@@ -56,6 +56,9 @@ Vagrant is an open-source software product for building and maintaining portable
 
 > Note: For more information about vagrant, visit the [vagrant official documentation](https://www.vagrantup.com/))
 
+## Architecture
+The `architecture` label indicates the architecture that will be used by an instance to be deployed. Defaults to `amd64`
+- Valid values: `amd64`, `arm64v8`
 
 ## Instances
 The `instances` label indicates the operating system to be deployed in the AWS instance. Operating systems supported by service:
