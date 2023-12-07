@@ -30,6 +30,7 @@ The basic structure for a deployment is shown below:
       memory: <MEMORY1>
     - cpu: <CPU2>
       memory: <MEMORY2>
+  architecture: <ARCHITECTURE>
   groups: ['GROUP1', 'GROUP2']
 ```
 
@@ -63,6 +64,7 @@ The `architecture` label indicates the architecture that will be used by an inst
 ## Instances
 The `instances` label indicates the operating system to be deployed in the AWS instance. Operating systems supported by service:
 
+> NOTE: Systems that support `arm64v8` architecture are marked.
 <details>
 
 <summary> EC2 </summary>
@@ -72,14 +74,17 @@ The `instances` label indicates the operating system to be deployed in the AWS i
 
 - ***centos_8*** for Centos 8
 
+- ***centos_7*** for Centos 7 - Supports ***arm64v8*** architecture
+
 - ***debian_10*** for Debian 10
 
-- ***ubuntu_22*** for Ubuntu 22
+- ***ubuntu_22*** for Ubuntu 22 - Supports ***arm64v8*** architecture
 
 - ***windows_server_2016*** for Windows Server 2016
 
 - ***windows_server_2022*** for Windows Server 2022
 
+- ***windows_11*** for Windows 11
 
 </details>
 
@@ -89,11 +94,15 @@ The `instances` label indicates the operating system to be deployed in the AWS i
 
 - ***amazonlinux_2*** for Amazon Linux 2
 
+- ***centos_7*** for Centos 7
+
 - ***centos_8*** for Centos 8
 
 - ***reddhat_8*** for Redhat 8
 
 - ***ubuntu_22*** for Ubuntu 22
+
+- ***debian_10*** for Debian 10
 
 - ***debian_11*** for Debian 11
 
@@ -104,6 +113,10 @@ The `instances` label indicates the operating system to be deployed in the AWS i
 <summary> Vagrant </summary>
 
 - ***macos_1015*** for Macos
+
+- ***macos_13*** for Macos Ventura - ONLY ***arm64v8*** architecture
+
+- ***macos_1400*** for Macos Sonoma - ONLY ***arm64v8*** architecture
 
 - ***solaris_10*** for Solaris 10
 
